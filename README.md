@@ -12,22 +12,11 @@ Customer and colleague asks reach me through mail, chat and meetings, across a f
 ![Liam OS in demo mode with fictional data](assets/liam-os-today.png)
 <sub>Demo mode, fictional companies.</sub>
 
-```mermaid
-%%{init: {'theme': 'neutral'}}%%
-flowchart LR
-  S["Mail, chat, meeting notes,<br/>CRM, calendar"] --> D["Detection agents<br/>one per source, read-only"]
-  D --> L[("Ask ledger")]
-  L --> R["Research and draft agent<br/>claims table with sources"]
-  R --> G{"Quality gate<br/>separate model, sees only<br/>ask, draft and claims"}
-  G -- fail --> F["Repair"] --> G
-  G -- pass --> W["Write guard<br/>one draft, approved text only"]
-  W --> M(["I review and send"])
-  M -. "what I actually sent" .-> R
-```
+![How Liam OS works: sources, detection agents, ask ledger, research and draft, quality gate, write guard, me](assets/liam-os-architecture.png)
 
 **First month, measured** (25 Nov to 18 Dec 2026)
 
-| | |
+| Metric | Value |
 |---|---|
 | Asks found | 117, across 34 accounts |
 | Real asks, by my own labels | at least 91% (97% if the ones I dropped count as real) |
